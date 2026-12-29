@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "792993258502",
+    "project_id": "lumen-app-aa33d",
+    "storage_bucket": "lumen-app-aa33d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792993258502:android:23c77039cffce149867787",
+        "android_client_info": {
+          "package_name": "com.mariam.lumen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "792993258502-lib2a9u1dlfapqg6fp2rc7i2m26pljmu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mariam.lumen",
+            "certificate_hash": "20ebef54f8da6012bebf75540863cdd856e297ad"
+          }
+        },
+        {
+          "client_id": "792993258502-napfcht42qv7jfg3ekpg3kcuh5kev3om.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzPmB7Wl_ZB5-TQs9HiZtjaESOX5j0vEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "792993258502-napfcht42qv7jfg3ekpg3kcuh5kev3om.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "792993258502-of8mmcr5bf7ajn13l4gl6q526g5rcfc8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mariam.lumen"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
